@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% block content %}
+<h2>Demandeurs</h2>
+
+<a href="{% url 'demandeur_create' %}">Ajouter</a>
+
+<ul>
+{% for d in demandeurs %}
+    <li>
+        {{ d.nom }} {{ d.prenom }} - {{ d.email }}
+    </li>
+{% endfor %}
+</ul>
+ 
+    {% endblock %}

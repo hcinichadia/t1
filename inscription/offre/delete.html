@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% block content %}
+    <h2>Supprimer {{ offre.titre }} ?</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    <button type="submit">Confirmer</button>
+</form>
+
+    {% endblock %}
